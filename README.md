@@ -11,6 +11,7 @@ My agent skills for Claude Code. Each skill is a folder with a `SKILL.md` that t
 ### [Communication](./skills/communication/README.md)
 
 - **[brief-explanation](./skills/communication/brief-explanation/SKILL.md)**: Answers technical questions short and layered: the answer first, one idea per message, then "go deeper" teasers to pick from.
+- **[bros-mode](./skills/communication/bros-mode/SKILL.md)**: Talks like your chronically-online homie, with sad-boy emojis, slang and sarcasm, and the facts still right. Only on when you call `/bros-mode`.
 
 ## Installation
 
