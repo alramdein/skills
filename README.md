@@ -13,6 +13,10 @@ My agent skills for Claude Code. Each skill is a folder with a `SKILL.md` that t
 - **[brief-explanation](./skills/communication/brief-explanation/SKILL.md)**: Answers technical questions short and layered: the answer first, one idea per message, then "go deeper" teasers to pick from.
 - **[bros-mode](./skills/communication/bros-mode/SKILL.md)**: Talks like your chronically-online homie, with sad-boy emojis, slang and sarcasm, and the facts still right. Only on when you call `/bros-mode`.
 
+### [Design](./skills/design/README.md)
+
+- **[thumbnail-chef](./skills/design/thumbnail-chef/SKILL.md)**: Makes YouTube thumbnails for talking-head videos: your real face, one strong visual idea and a few heavy words, adapted to the topic and mood.
+
 ## Installation
 
 With [skills.sh](https://skills.sh):
