@@ -1,0 +1,14 @@
+{
+ "video": "short-1.mp4",
+ "cover": "thumbnails/cover.jpg",
+ "to": ["youtube", "instagram"],
+ "youtube_account": "yourchannel",
+ "instagram_account": "yourhandle",
+ "youtube_title": "Title #shorts",
+ "youtube_description": "Description",
+ "tags": ["tag one", "tag two"],
+ "privacy": "public",
+ "instagram_caption": "Caption",
+ "when": "2030-01-31T19:00:00",
+ "timezone": "Asia/Jakarta"
+}

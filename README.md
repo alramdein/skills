@@ -17,6 +17,11 @@ My agent skills for Claude Code. Each skill is a folder with a `SKILL.md` that t
 
 - **[thumbnail-chef](./skills/design/thumbnail-chef/SKILL.md)**: Makes YouTube thumbnails for talking-head videos: your real face, one strong visual idea and a few heavy words, adapted to the topic and mood.
 
+### [Video](./skills/video/README.md)
+
+- **[cook](./skills/video/cook/SKILL.md)**: Runs a whole video from one recording: asks a few questions that fit the video, edits it, then after your approval makes thumbnails, shorts and text, and uploads.
+- **[video-chef](./skills/video/video-chef/SKILL.md)**: Edits talking-head videos and full-screen shorts with HyperFrames: motion that explains, no clutter, the face always clear.
+
 ## Installation
 
 With [skills.sh](https://skills.sh):
